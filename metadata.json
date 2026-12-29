@@ -1,0 +1,8 @@
+{
+  "name": "Missing Dog Flyer Maker",
+  "description": "Customize pet photo, traits, reward, contact & tear-off tabs",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
